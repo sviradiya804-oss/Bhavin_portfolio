@@ -212,7 +212,7 @@ body:hover #cursor-glow {
 }
 
 .mobile-nav-link {
-    font-size: 1.1rem;
+    font-size: 1.5rem;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -337,8 +337,13 @@ body:hover #cursor-glow {
 /* Responsive */
 @media (max-width: 1024px) {
     .about-grid {
-        grid-template-columns: 1fr;
         gap: 2rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .about-grid {
+        grid-template-columns: 1fr;
     }
 
     .skills-grid,
@@ -348,10 +353,13 @@ body:hover #cursor-glow {
 }
 
 @media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
 
-    .nav-links,
     .nav-cta {
         display: none;
+        /* Hide CTA on mobile to save space, or move to menu if needed */
     }
 
     .menu-toggle {
@@ -366,8 +374,16 @@ body:hover #cursor-glow {
         grid-template-columns: 1fr;
     }
 
+    .mobile-menu {
+        width: 100%;
+        /* Full width on mobile for better UX */
+        max-width: none;
+        border-left: none;
+    }
+
     .container {
-        padding: 0 1.2rem;
+        padding: 0 1.5rem;
+        /* Slightly more padding */
     }
 }
 

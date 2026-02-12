@@ -116,3 +116,16 @@
     color: var(--text-primary);
     transform: translateX(3px);
 }
+
+/* Responsive Projects */
+@media (max-width: 768px) {
+    .project-card {
+        padding: 1.5rem;
+    }
+
+    .project-number {
+        font-size: 2.5rem;
+        top: 0.5rem;
+        right: 0.8rem;
+    }
+}

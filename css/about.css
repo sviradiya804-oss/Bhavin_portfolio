@@ -78,3 +78,14 @@
     color: var(--text-muted);
     line-height: 1.6;
 }
+
+/* Responsive About */
+@media (max-width: 768px) {
+    .about-grid {
+        gap: 2rem;
+    }
+
+    .highlight-card {
+        padding: 1.1rem;
+    }
+}

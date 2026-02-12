@@ -187,3 +187,23 @@
 .skills-marquee:hover .marquee-track {
     animation-play-state: paused;
 }
+
+/* Responsive Skills */
+@media (max-width: 768px) {
+    .skill-category {
+        padding: 1.2rem;
+    }
+
+    .skills-marquee {
+        margin-top: 2rem;
+        padding: 1.5rem 0;
+    }
+
+    .marquee-track {
+        gap: 2rem;
+    }
+
+    .marquee-track img {
+        height: 32px;
+    }
+}
