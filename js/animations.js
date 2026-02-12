@@ -30,18 +30,18 @@ export function initAnimations() {
     });
   });
 
-  // Skill tags stagger
-  gsap.utils.toArray('.skill-category').forEach((cat) => {
-    const tags = cat.querySelectorAll('.skill-tag');
-    gsap.from(tags, {
-      scrollTrigger: { trigger: cat, start: 'top 80%', toggleActions: 'play none none none' },
-      scale: 0,
-      opacity: 0,
-      duration: 0.35,
-      stagger: 0.04,
-      ease: 'back.out(1.7)',
-    });
-  });
+  // Skill tags stagger - removed to fix production visibility issue
+  // gsap.utils.toArray('.skill-category').forEach((cat) => {
+  //   const tags = cat.querySelectorAll('.skill-tag');
+  //   gsap.from(tags, {
+  //     scrollTrigger: { trigger: cat, start: 'top 80%', toggleActions: 'play none none none' },
+  //     scale: 0,
+  //     opacity: 0,
+  //     duration: 0.35,
+  //     stagger: 0.04,
+  //     ease: 'back.out(1.7)',
+  //   });
+  // });
 
   // Project cards
   gsap.utils.toArray('.project-card').forEach((card, i) => {
