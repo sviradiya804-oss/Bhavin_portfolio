@@ -1,0 +1,129 @@
+/* ============================
+   EXPERIENCE TIMELINE
+   ============================ */
+.experience-section {
+    background: var(--bg-secondary);
+}
+
+.timeline {
+    position: relative;
+    padding-left: 2.5rem;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 2px;
+    background: linear-gradient(180deg, var(--accent-secondary), var(--accent-warm), var(--text-light));
+    border-radius: 1px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 2rem;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -2.5rem;
+    top: 0.3rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #fff;
+    border: 3px solid var(--accent-secondary);
+    box-shadow: 0 0 0 4px rgba(124, 154, 142, 0.1);
+    transition: all 0.3s ease;
+    transform: translateX(-4px);
+}
+
+.timeline-item:nth-child(2) .timeline-marker {
+    border-color: var(--accent-warm);
+    box-shadow: 0 0 0 4px rgba(196, 151, 122, 0.1);
+}
+
+.timeline-item:nth-child(3) .timeline-marker {
+    border-color: var(--accent-tertiary);
+    box-shadow: 0 0 0 4px rgba(184, 169, 201, 0.1);
+}
+
+.timeline-item:hover .timeline-marker {
+    transform: translateX(-4px) scale(1.4);
+}
+
+.timeline-content {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.5rem;
+    transition: all 0.4s var(--ease-out);
+    box-shadow: var(--shadow-sm);
+}
+
+.timeline-content:hover {
+    border-color: var(--border-hover);
+    background: var(--bg-card-hover);
+    transform: translateX(5px);
+    box-shadow: var(--shadow-lg);
+}
+
+.timeline-date {
+    font-size: 0.68rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 0.15rem 0.6rem;
+    border-radius: var(--radius-full);
+    color: var(--accent-secondary);
+    background: rgba(124, 154, 142, 0.08);
+}
+
+.timeline-item:nth-child(2) .timeline-date {
+    color: var(--accent-warm);
+    background: rgba(196, 151, 122, 0.08);
+}
+
+.timeline-item:nth-child(3) .timeline-date {
+    color: var(--accent-tertiary);
+    background: rgba(184, 169, 201, 0.08);
+}
+
+.timeline-title {
+    font-size: 1.05rem;
+    font-weight: 800;
+    margin: 0.4rem 0 0.15rem;
+}
+
+.timeline-company {
+    font-size: 0.83rem;
+    color: var(--text-muted);
+    font-weight: 500;
+    margin-bottom: 0.6rem;
+}
+
+.timeline-details li {
+    position: relative;
+    padding-left: 1rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+}
+
+.timeline-details li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0.65rem;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--text-light);
+}
