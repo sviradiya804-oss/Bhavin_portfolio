@@ -30,18 +30,8 @@ export function initAnimations() {
     });
   });
 
-  // Skill tags stagger
-  gsap.utils.toArray('.skill-category').forEach((cat) => {
-    const tags = cat.querySelectorAll('.skill-tag');
-    gsap.from(tags, {
-      scrollTrigger: { trigger: cat, start: 'top 80%', toggleActions: 'play none none none' },
-      scale: 0,
-      opacity: 0,
-      duration: 0.35,
-      stagger: 0.04,
-      ease: 'back.out(1.7)',
-    });
-  });
+  // Skill tags stagger - migrated to CSS reveal-up to fix production visibility
+  // GSAP animation removed to prevent conflict with IntersectionObserver
 
   // Project cards
   gsap.utils.toArray('.project-card').forEach((card, i) => {
