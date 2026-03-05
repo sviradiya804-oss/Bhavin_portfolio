@@ -8,6 +8,16 @@
     align-items: start;
 }
 
+.about-text {
+    background: var(--bg-card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow-md);
+}
+
 .about-text p {
     font-size: 0.95rem;
     color: var(--text-secondary);

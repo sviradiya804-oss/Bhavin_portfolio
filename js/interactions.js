@@ -55,9 +55,9 @@ function initCounters() {
             (function tick(now) {
               const p = Math.min((now - start) / dur, 1);
               const eased = 1 - Math.pow(1 - p, 4);
-              el.textContent = Math.floor(eased * target);
+              el.innerHTML = Math.floor(eased * target) + '<span class="stat-plus">+</span>';
               if (p < 1) requestAnimationFrame(tick);
-              else el.textContent = target;
+              else el.innerHTML = target + '<span class="stat-plus">+</span>';
             })(start);
           });
         }
@@ -72,10 +72,10 @@ function initCounters() {
 /* ---- Typed Text ---- */
 function initTypedText() {
   const roles = [
-    'Full-Stack Developer',
-    'DevOps Engineer',
-    'Cloud Architect',
-    'Problem Solver',
+    'Mobile Developer',
+    'Flutter Developer',
+    'React Native Developer',
+    'Full-Stack Engineer',
   ];
   let roleIdx = 0, charIdx = 0, deleting = false;
   const el = document.querySelector('.hero-role');
